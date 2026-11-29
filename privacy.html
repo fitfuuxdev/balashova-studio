@@ -5,31 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Политика обработки персональных данных — Студия Балашовой Надежды</title>
 <meta name="description" content="Политика обработки персональных данных студии «Балашовой Надежды»: какие данные собираются, зачем, как хранятся и как отозвать согласие.">
-<meta name="theme-color" content="#1E332B">
+<meta name="theme-color" content="#F3F9FD">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <style>
 :root{
-  --bg:#F4EDE1;--green:#1E332B;--terra:#B4553A;--cream:#F4EDE1;
-  --muted:rgba(30,51,43,.62);--line:rgba(30,51,43,.15);
+  --base:#F3F9FD;
+  --sky:#B7D6EE;
+  --sky-light:#D6E9F7;
+  --rose:#F7D9E2;
+  --paper:#FFFFFF;
+  --paper-92:rgba(255,255,255,.92);
+  --ink:#1B2E26;
+  --body:#44544A;
+  --accent:#B4553A;
+  --accent-small:#9E4630;
+  --line:rgba(27,46,38,.12);
+  --muted:#526258;
   --serif:Georgia,"PT Serif","Times New Roman",serif;
   --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--green);font-family:var(--sans);font-size:16px;line-height:1.65;hyphens:auto;overflow-wrap:break-word}
+html{-webkit-text-size-adjust:100%;background:var(--base)}
+body{margin:0;background:transparent;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.65;hyphens:auto;overflow-wrap:break-word}
+body::before{content:"";position:fixed;inset:-20vmax;z-index:-1;background:var(--base);pointer-events:none;contain:strict}
+.bg-layer{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.glow{position:absolute;border-radius:50%;will-change:transform;pointer-events:none}
+.glow-sky{top:-10%;left:-10%;width:70vmax;height:70vmax;background:radial-gradient(circle,rgba(183,214,238,.55) 0%,rgba(214,233,247,.30) 45%,transparent 70%);animation:glow-sky 26s ease-in-out infinite alternate}
+.glow-rose{top:50%;left:50%;width:55vmax;height:55vmax;margin-top:-27.5vmax;margin-left:-27.5vmax;background:radial-gradient(circle,rgba(247,217,226,.50) 0%,transparent 65%);animation:glow-rose 34s ease-in-out infinite alternate}
+.glow-white{bottom:-10%;right:-10%;width:60vmax;height:60vmax;background:radial-gradient(circle,rgba(255,255,255,.75) 0%,transparent 70%);animation:glow-white 30s ease-in-out infinite alternate}
+@keyframes glow-sky{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
+@keyframes glow-rose{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,3%,0) scale(1.08)}}
+@keyframes glow-white{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3%,-2%,0) scale(1.05)}}
+.bg-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.025;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px 200px;background-repeat:repeat}
 img{max-width:100%;display:block}
-a{color:var(--terra)}
+a{color:var(--accent-small)}
 .container{width:100%;max-width:900px;margin-inline:auto;padding-inline:24px}
 .policy-header{border-bottom:1px solid var(--line)}
 .policy-header .container{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
-.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--green)}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .brand img{width:52px;height:52px;object-fit:cover;flex-shrink:0}
 .brand-text{display:flex;flex-direction:column;gap:3px;line-height:1.15}
 .brand-name{font-family:var(--serif);font-size:14px;letter-spacing:.01em;white-space:nowrap}
-.brand-kicker{font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.65;white-space:nowrap}
-.back{font-size:12px;line-height:1.5;color:var(--green);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;white-space:nowrap}
+.brand-kicker{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.back{font-size:12px;line-height:1.5;color:var(--accent-small);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;white-space:nowrap}
 main{padding:72px 24px 88px}
-h1,h2{font-family:var(--serif);font-weight:400;text-wrap:balance;hyphens:manual}
+h1,h2{font-family:var(--serif);font-weight:400;text-wrap:balance;hyphens:manual;color:var(--ink)}
 h1{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-.01em;margin:0 0 14px;max-width:22ch}
 h2{font-size:24px;line-height:1.25;margin:38px 0 14px}
 p{margin:0 0 14px;max-width:75ch}
@@ -37,14 +57,18 @@ ul{margin:0 0 16px;padding-left:22px;max-width:75ch}
 li{margin-bottom:8px}
 .intro{font-size:18px;line-height:1.6;max-width:70ch}
 .meta{font-size:13px;line-height:1.5;color:var(--muted);margin-bottom:34px}
-.operator{border:1px solid var(--line);padding:22px;margin:18px 0 24px;background:rgba(30,51,43,.02)}
+.operator{border:1px solid var(--line);padding:22px;margin:18px 0 24px;background:var(--paper-92)}
 .operator p{margin:0 0 8px;font-size:15px}
 .operator p:last-child{margin-bottom:0}
 .operator strong{font-weight:600}
 .note{font-size:13px;line-height:1.55;color:var(--muted);margin-top:28px}
 .policy-footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;line-height:1.5;color:var(--muted)}
 .policy-footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.policy-footer a{color:var(--green);text-underline-offset:3px}
+.policy-footer a{color:var(--accent-small);text-underline-offset:3px}
+@media (max-width:768px){
+  .glow-white{display:none}
+  .glow{animation:none}
+}
 @media (max-width:560px){
   .policy-header .container{min-height:68px}
   .brand img{width:44px;height:44px}
@@ -57,10 +81,17 @@ li{margin-bottom:8px}
 }
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto}
+  .glow{animation:none !important}
 }
 </style>
 </head>
 <body>
+<div class="bg-layer" aria-hidden="true">
+  <div class="glow glow-sky"></div>
+  <div class="glow glow-rose"></div>
+  <div class="glow glow-white"></div>
+</div>
+<div class="bg-grain" aria-hidden="true"></div>
 <header class="policy-header">
   <div class="container">
     <a class="brand" href="index.html" aria-label="Студия Балашовой Надежды — на главную">
