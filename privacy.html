@@ -5,22 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Политика обработки персональных данных — Студия Балашовой Надежды</title>
 <meta name="description" content="Политика обработки персональных данных студии «Балашовой Надежды»: какие данные собираются, зачем, как хранятся и как отозвать согласие.">
-<meta name="theme-color" content="#F3F9FD">
+<meta name="theme-color" content="#F6EFE4">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <style>
 :root{
-  --base:#F3F9FD;
-  --sky:#B7D6EE;
-  --sky-light:#D6E9F7;
-  --rose:#F7D9E2;
+  --base:#F6EFE4;
+  --saffron:#E2A93B;
+  --aubergine:#5B3F5E;
+  --brick:#A63D33;
+  --ink:#241A20;
+  --deep:#1A1216;
+  --body:#4A3F44;
+  --accent:#A63D33;
+  --accent-small:#8E3229;
+  --line:rgba(36,26,32,.14);
+  --line-light:rgba(246,239,228,.18);
   --paper:#FFFFFF;
-  --paper-92:rgba(255,255,255,.92);
-  --ink:#1B2E26;
-  --body:#44544A;
-  --accent:#B4553A;
-  --accent-small:#9E4630;
-  --line:rgba(27,46,38,.12);
-  --muted:#526258;
+  --paper-94:rgba(255,255,255,.94);
+  --muted:var(--body);
   --serif:Georgia,"PT Serif","Times New Roman",serif;
   --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
 }
@@ -30,13 +32,13 @@ body{margin:0;background:transparent;color:var(--body);font-family:var(--sans);f
 body::before{content:"";position:fixed;inset:-20vmax;z-index:-1;background:var(--base);pointer-events:none;contain:strict}
 .bg-layer{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .glow{position:absolute;border-radius:50%;will-change:transform;pointer-events:none}
-.glow-sky{top:-10%;left:-10%;width:70vmax;height:70vmax;background:radial-gradient(circle,rgba(183,214,238,.55) 0%,rgba(214,233,247,.30) 45%,transparent 70%);animation:glow-sky 26s ease-in-out infinite alternate}
-.glow-rose{top:50%;left:50%;width:55vmax;height:55vmax;margin-top:-27.5vmax;margin-left:-27.5vmax;background:radial-gradient(circle,rgba(247,217,226,.50) 0%,transparent 65%);animation:glow-rose 34s ease-in-out infinite alternate}
-.glow-white{bottom:-10%;right:-10%;width:60vmax;height:60vmax;background:radial-gradient(circle,rgba(255,255,255,.75) 0%,transparent 70%);animation:glow-white 30s ease-in-out infinite alternate}
-@keyframes glow-sky{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
-@keyframes glow-rose{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,3%,0) scale(1.08)}}
-@keyframes glow-white{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3%,-2%,0) scale(1.05)}}
-.bg-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.025;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px 200px;background-repeat:repeat}
+.glow-saffron{top:-12%;left:-10%;width:65vmax;height:65vmax;background:radial-gradient(circle,rgba(226,169,59,.32) 0%,transparent 68%);animation:glow-saffron 26s ease-in-out infinite alternate}
+.glow-aubergine{top:30%;right:-12%;width:55vmax;height:55vmax;background:radial-gradient(circle,rgba(91,63,94,.26) 0%,transparent 66%);animation:glow-aubergine 34s ease-in-out infinite alternate}
+.glow-brick{bottom:-14%;left:2%;width:45vmax;height:45vmax;background:radial-gradient(circle,rgba(166,61,51,.22) 0%,transparent 65%);animation:glow-brick 30s ease-in-out infinite alternate}
+@keyframes glow-saffron{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
+@keyframes glow-aubergine{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,3%,0) scale(1.08)}}
+@keyframes glow-brick{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.04)}}
+.bg-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.03;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px 200px;background-repeat:repeat}
 img{max-width:100%;display:block}
 a{color:var(--accent-small)}
 .container{width:100%;max-width:900px;margin-inline:auto;padding-inline:24px}
@@ -57,7 +59,7 @@ ul{margin:0 0 16px;padding-left:22px;max-width:75ch}
 li{margin-bottom:8px}
 .intro{font-size:18px;line-height:1.6;max-width:70ch}
 .meta{font-size:13px;line-height:1.5;color:var(--muted);margin-bottom:34px}
-.operator{border:1px solid var(--line);padding:22px;margin:18px 0 24px;background:var(--paper-92)}
+.operator{border:1px solid var(--line);padding:22px;margin:18px 0 24px;background:var(--paper-94)}
 .operator p{margin:0 0 8px;font-size:15px}
 .operator p:last-child{margin-bottom:0}
 .operator strong{font-weight:600}
@@ -66,7 +68,7 @@ li{margin-bottom:8px}
 .policy-footer .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .policy-footer a{color:var(--accent-small);text-underline-offset:3px}
 @media (max-width:768px){
-  .glow-white{display:none}
+  .glow-brick{display:none}
   .glow{animation:none}
 }
 @media (max-width:560px){
@@ -87,9 +89,9 @@ li{margin-bottom:8px}
 </head>
 <body>
 <div class="bg-layer" aria-hidden="true">
-  <div class="glow glow-sky"></div>
-  <div class="glow glow-rose"></div>
-  <div class="glow glow-white"></div>
+  <div class="glow glow-saffron"></div>
+  <div class="glow glow-aubergine"></div>
+  <div class="glow glow-brick"></div>
 </div>
 <div class="bg-grain" aria-hidden="true"></div>
 <header class="policy-header">
