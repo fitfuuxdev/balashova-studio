@@ -315,6 +315,7 @@ section[id]{scroll-margin-top:96px}
 .route-card .route-link::after{display:none}
 .route-card .route-link .btn-arrow{transition:transform 250ms var(--ease-out)}
 .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:52px;padding-top:20px;border-top:1px solid var(--line-cream);font-size:13px;line-height:1.5;color:var(--muted-cream)}
+.footer-bottom a{color:var(--cream);text-underline-offset:3px}
 .footer-bottom .disclaimer{max-width:52ch;color:rgba(244,237,225,.8)}
 
 /* reveal */
@@ -799,11 +800,10 @@ section[id]{scroll-margin-top:96px}
           <div class="field consent">
             <label class="consent-label" for="consent">
               <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
-              <span>Согласен на обработку персональных данных согласно <a href="/privacy" target="_blank" rel="noopener noreferrer">политике конфиденциальности</a>.</span>
+              <span>Согласен на обработку персональных данных согласно <a href="privacy.html" target="_blank" rel="noopener noreferrer">политике конфиденциальности</a>.</span>
             </label>
             <p class="field-error" id="consent-error" hidden>Нужно согласие на обработку персональных данных.</p>
           </div>
-          <!-- TODO: страница /privacy должна быть создана на домене -->
           <button class="btn btn-primary form-submit" type="submit" aria-busy="false">
             <span class="btn-label">Отправить заявку</span>
             <span class="btn-arrow" aria-hidden="true">→</span>
@@ -854,6 +854,7 @@ section[id]{scroll-margin-top:96px}
     </div>
     <div class="footer-bottom">
       <p class="disclaimer">Информация о ценах не является публичной офертой.</p>
+      <p><a href="privacy.html">Политика конфиденциальности</a></p>
       <p>© <span id="year">2026</span> Студия Балашовой Надежды</p>
     </div>
   </div>
