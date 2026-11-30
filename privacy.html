@@ -31,13 +31,10 @@ html{-webkit-text-size-adjust:100%;background:var(--base)}
 body{margin:0;background:transparent;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.65;hyphens:auto;overflow-wrap:break-word}
 body::before{content:"";position:fixed;inset:-20vmax;z-index:-1;background:var(--base);pointer-events:none;contain:strict}
 .bg-layer{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.glow{position:absolute;border-radius:50%;will-change:transform;pointer-events:none}
-.glow-saffron{top:-12%;left:-10%;width:65vmax;height:65vmax;background:radial-gradient(circle,rgba(201,106,122,.32) 0%,transparent 68%);animation:glow-saffron 26s ease-in-out infinite alternate}
-.glow-aubergine{top:30%;right:-12%;width:55vmax;height:55vmax;background:radial-gradient(circle,rgba(140,47,68,.26) 0%,transparent 66%);animation:glow-aubergine 34s ease-in-out infinite alternate}
-.glow-brick{bottom:-14%;left:2%;width:45vmax;height:45vmax;background:radial-gradient(circle,rgba(201,106,122,.2) 0%,transparent 65%);animation:glow-brick 30s ease-in-out infinite alternate}
-@keyframes glow-saffron{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
-@keyframes glow-aubergine{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,3%,0) scale(1.08)}}
-@keyframes glow-brick{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(2%,-2%,0) scale(1.04)}}
+.glow{position:absolute;border-radius:50%;pointer-events:none}
+.glow-saffron{top:-12%;left:-10%;width:65vmax;height:65vmax;background:radial-gradient(circle,rgba(201,106,122,.32) 0%,transparent 68%)}
+.glow-aubergine{top:30%;right:-12%;width:55vmax;height:55vmax;background:radial-gradient(circle,rgba(140,47,68,.26) 0%,transparent 66%)}
+.glow-brick{bottom:-14%;left:2%;width:45vmax;height:45vmax;background:radial-gradient(circle,rgba(201,106,122,.2) 0%,transparent 65%)}
 .bg-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.03;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px 200px;background-repeat:repeat}
 img{max-width:100%;display:block}
 a{color:var(--accent-small)}
