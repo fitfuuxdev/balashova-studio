@@ -443,15 +443,15 @@ main > .section{border-top:1px solid var(--line)}
 }
 
 /* cookie consent */
-.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:70;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:760px;margin-inline:auto;padding:16px 20px;background:var(--paper);border:1px solid var(--line)}
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:760px;margin-inline:auto;padding:16px 20px;background:var(--paper);border:1px solid var(--line);pointer-events:auto}
 .cookie-bar p{margin:0;max-width:46ch;font-size:13px;line-height:1.5;color:var(--body)}
 .cookie-bar a{color:var(--accent-small);text-underline-offset:3px}
 .cookie-actions{display:flex;flex-wrap:wrap;gap:10px}
-.cookie-bar .btn{height:44px;min-height:44px;padding:0 18px;font-size:12px;letter-spacing:.04em}
+.cookie-bar .btn{height:48px;min-height:48px;padding:0 20px;font-size:12px;letter-spacing:.04em}
 @media (max-width:640px){
   .cookie-bar{left:12px;right:12px;bottom:12px;padding:14px 16px}
-  .cookie-actions{width:100%}
-  .cookie-actions .btn{flex:1}
+  .cookie-actions{width:100%;flex-direction:column;gap:8px}
+  .cookie-actions .btn{width:100%}
 }
 
 </style>

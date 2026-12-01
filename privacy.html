@@ -84,16 +84,16 @@ li{margin-bottom:8px}
 }
 
 /* cookie consent */
-.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:70;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:760px;margin-inline:auto;padding:16px 20px;background:var(--paper);border:1px solid var(--line)}
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:760px;margin-inline:auto;padding:16px 20px;background:var(--paper);border:1px solid var(--line);pointer-events:auto}
 .cookie-bar p{margin:0;max-width:46ch;font-size:13px;line-height:1.5;color:var(--body)}
 .cookie-bar a{color:var(--accent-small);text-underline-offset:3px}
 .cookie-actions{display:flex;flex-wrap:wrap;gap:10px}
-.cookie-btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border:1px solid transparent;background:var(--accent);color:var(--paper);font:inherit;font-size:12px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.cookie-btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border:1px solid transparent;background:var(--accent);color:var(--paper);font:inherit;font-size:12px;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
 .cookie-btn--ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 @media (max-width:640px){
   .cookie-bar{left:12px;right:12px;bottom:12px;padding:14px 16px}
-  .cookie-actions{width:100%}
-  .cookie-btn{flex:1}
+  .cookie-actions{width:100%;flex-direction:column;gap:8px}
+  .cookie-btn{width:100%}
 }
 </style>
 </head>
@@ -234,7 +234,7 @@ li{margin-bottom:8px}
 </footer>
 
 <div class="cookie-bar" id="cookie-bar" hidden>
-  <p>Сайт использует cookie для аналитики. Аналитические скрипты подключаются только с вашего согласия. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+  <p>Сайт использует cookie для аналитики. Аналитические скрипты подключаются только с вашего согласия. Подробнее — в разделе 12 этой Политики.</p>
   <div class="cookie-actions">
     <button class="cookie-btn" type="button" data-cookie="accept">Принять</button>
     <button class="cookie-btn cookie-btn--ghost" type="button" data-cookie="decline">Только необходимые</button>
