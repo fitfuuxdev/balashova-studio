@@ -918,6 +918,54 @@ main > .section{border-top:1px solid var(--line)}
 <script>
 (function () {
   'use strict';
+  var KEY = 'nb_cookie_consent_v2';
+  var METRIKA_ID = '';
+  var bar = document.getElementById('cookie-bar');
+  if (!bar) return;
+
+  function loadMetrika() {
+    if (!METRIKA_ID || window.__nbMetrikaLoaded) return;
+    window.__nbMetrikaLoaded = true;
+    window.ym = window.ym || function () {
+      (window.ym.a = window.ym.a || []).push(arguments);
+    };
+    window.ym.l = 1 * new Date();
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://mc.yandex.ru/metrika/tag.js';
+    document.head.appendChild(s);
+    window.ym(METRIKA_ID, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: false });
+  }
+
+  var stored = null;
+  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  bar.hidden = (stored === 'all' || stored === 'necessary');
+  if (stored === 'all') loadMetrika();
+
+  bar.addEventListener('click', function (event) {
+    var button = event.target.closest('[data-cookie]');
+    if (!button) return;
+    var value = button.getAttribute('data-cookie');
+    try { localStorage.setItem(KEY, value === 'accept' ? 'all' : 'necessary'); } catch (e) {}
+    bar.hidden = true;
+    if (value === 'accept') loadMetrika();
+  });
+
+  document.querySelectorAll('[data-cookie-settings]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      bar.hidden = false;
+      var first = bar.querySelector('[data-cookie]');
+      if (first) first.focus();
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hoverFine = window.matchMedia('(hover: hover)').matches;
@@ -1420,57 +1468,6 @@ main > .section{border-top:1px solid var(--line)}
     });
   }
   initMagnets();
-
-  /* cookie consent и Метрика */
-  var COOKIE_KEY = 'nb_cookie_consent';
-  var METRIKA_ID = '';
-  var cookieBar = document.getElementById('cookie-bar');
-
-  function loadMetrika() {
-    if (!METRIKA_ID || window.__nbMetrikaLoaded) return;
-    window.__nbMetrikaLoaded = true;
-    window.ym = window.ym || function () {
-      (window.ym.a = window.ym.a || []).push(arguments);
-    };
-    window.ym.l = 1 * new Date();
-    var script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://mc.yandex.ru/metrika/tag.js';
-    document.head.appendChild(script);
-    window.ym(METRIKA_ID, 'init', {
-      clickmap: true,
-      trackLinks: true,
-      accurateTrackBounce: true,
-      webvisor: false
-    });
-  }
-
-  if (cookieBar) {
-    var storedConsent = null;
-    try { storedConsent = localStorage.getItem(COOKIE_KEY); } catch (e) {}
-
-    if (!storedConsent) cookieBar.hidden = false;
-    if (storedConsent === 'all') loadMetrika();
-
-    cookieBar.addEventListener('click', function (event) {
-      var button = event.target.closest('[data-cookie]');
-      if (!button) return;
-      var value = button.getAttribute('data-cookie');
-      try { localStorage.setItem(COOKIE_KEY, value === 'accept' ? 'all' : 'necessary'); } catch (e) {}
-      cookieBar.hidden = true;
-      if (value === 'accept') loadMetrika();
-    });
-
-    document.querySelectorAll('[data-cookie-settings]').forEach(function (link) {
-      link.addEventListener('click', function (event) {
-        event.preventDefault();
-        try { localStorage.removeItem(COOKIE_KEY); } catch (e) {}
-        cookieBar.hidden = false;
-        var firstButton = cookieBar.querySelector('[data-cookie]');
-        if (firstButton) firstButton.focus();
-      });
-    });
-  }
 
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
