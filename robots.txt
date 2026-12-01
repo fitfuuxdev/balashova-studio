@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /privacy.html
-
-Host: https://fitfuuxdev.github.io/balashova-studio
-Sitemap: https://fitfuuxdev.github.io/balashova-studio/sitemap.xml
